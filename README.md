@@ -1,7 +1,10 @@
+# Hi, I'm Madamala Sai Keerthi 
+
 # Hi, I'm Madamala Sai Keerthi 👋
 
 Computer Science undergraduate at KL University, specializing in
-Cloud Native Computing and DevOps.
+Cloud Native Computing and DevOps. Interested in software engineering,
+full-stack development, and building practical solutions through technology.
 
 ## About Me
 
